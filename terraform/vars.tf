@@ -90,3 +90,26 @@ variable "acr_admin_enabled" {
   type        = bool
   default     = true
 }
+variable "aks_name" {
+  description = "Nombre del clúster AKS"
+  type        = string
+  default     = "aks-casopractico2"
+}
+
+variable "aks_dns_prefix" {
+  description = "DNS prefix del clúster AKS"
+  type        = string
+  default     = "aks-casopractico2"
+}
+
+variable "aks_node_count" {
+  description = "Cantidad de nodos del clúster"
+  type        = number
+  default     = 1
+}
+
+variable "aks_vm_size" {
+  description = "Tamaño de nodo para AKS"
+  type        = string
+  default     = "Standard_D2s_v3"
+}

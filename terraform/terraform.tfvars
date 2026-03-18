@@ -19,3 +19,8 @@ public_ip_name = "pip-casopractico2"
 acr_name          = "acrcasopractico2carlo01"
 acr_sku           = "Basic"
 acr_admin_enabled = true
+
+aks_name       = "aks-casopractico2"
+aks_dns_prefix = "aks-casopractico2"
+aks_node_count = 1
+aks_vm_size    = "Standard_D2s_v3"

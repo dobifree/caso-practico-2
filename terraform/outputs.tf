@@ -45,3 +45,7 @@ output "ssh_connection_command" {
   description = "Comando sugerido para conectarte por SSH"
   value       = "ssh -i ${local_file.private_key_pem.filename} ${var.admin_username}@${azurerm_public_ip.public_ip.ip_address}"
 }
+output "aks_name" {
+  description = "Nombre del clúster AKS"
+  value       = azurerm_kubernetes_cluster.aks.name
+}
