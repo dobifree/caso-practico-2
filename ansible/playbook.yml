@@ -1,0 +1,11 @@
+- name: Preparar ACR desde localhost
+  hosts: local
+  gather_facts: false
+  roles:
+    - acr
+
+- name: Preparar VM y desplegar Nginx con Podman
+  hosts: vm
+  become: true
+  roles:
+    - vm

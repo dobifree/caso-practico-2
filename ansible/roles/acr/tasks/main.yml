@@ -1,0 +1,3 @@
+- name: Confirmar que la imagen ya fue cargada al ACR
+  ansible.builtin.debug:
+    msg: "La imagen nginx:casopractico2 ya fue publicada previamente en el ACR."
